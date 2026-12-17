@@ -18,6 +18,12 @@ role-based access control enforced in a Spring Boot API, and optional MFA in Key
 - MFA (TOTP) can be switched on in Keycloak with no code changes
 - Security tests for the 401 and 403 cases
 
+## Screenshots
+
+| Keycloak login | alice (user): admin API returns 403 | bob (admin): admin API returns 200 |
+|---|---|---|
+| ![Keycloak login](docs/keycloak-login.jpg) | ![alice gets 403](docs/alice-403.jpg) | ![bob gets 200](docs/bob-200.jpg) |
+
 ## How it works
 
 1. The React app sends the user to Keycloak's login page (Authorization Code + PKCE).
